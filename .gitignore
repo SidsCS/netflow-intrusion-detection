@@ -1,0 +1,13 @@
+# big data files (download them from the UQ site, see README)
+data/
+fe6cb615d161452c_MOHANAD_A4706/
+*.zip
+
+# old submission copies and personal notes
+Project Progress Submission/
+PROJECT_PLAN.md
+COURSE_NOTES.md
+
+# jupyter / python junk
+.ipynb_checkpoints/
+__pycache__/
