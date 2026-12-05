@@ -6,8 +6,8 @@ CS 4347 Intro to Machine Learning, Fall 2026, final project report
 
 | Name | NetID | Role |
 |---|---|---|
-| Siddharth Singh | kxp10 | [FILL IN] |
-| Nishant Shrestha | nop16 | [FILL IN] |
+| Siddharth Singh | kxp10 | Data cleaning, EDA, baselines, leakage checks, cross-network test |
+| Nishant Shrestha | nop16 | Feature selection, PCA/LDA, gradient boosting tuning |
 
 Code: https://github.com/SidsCS/netflow-intrusion-detection
 
@@ -169,8 +169,8 @@ For the 23-feature random forest and LDA, CIC to UNSW is scored on the UNSW trai
 
 | Name | Contribution | Sections Authored / Tasks Completed |
 |---|---|---|
-| Siddharth Singh | [FILL IN] | [FILL IN] |
-| Nishant Shrestha | [FILL IN] | [FILL IN] |
+| Siddharth Singh | Data, baselines, leakage checks and the cross-network test | Data loading and cleaning, EDA, all four baselines, the leakage checks, the first feature selection / PCA / boosting runs in `progress.ipynb`, the progress report, and the cross-network test |
+| Nishant Shrestha | Improved methods for the final (joined after the proposal) | Feature selection, PCA/LDA and gradient boosting tuning, starting from the first versions in `progress.ipynb` |
 
 **Milestones**
 
@@ -205,6 +205,6 @@ The project is finished, so this is what we'd do with more time:
 - [x] Expanded project proposal with feedback integrated (sections 2 and 3)
 - [x] EDA with visual and statistical findings (section 4)
 - [x] Baseline and improved methods/results (sections 5 and 6)
-- [ ] Team contributions table (section 7)
+- [x] Team contributions table (section 7)
 - [x] Future/mitigation plans (section 8)
 - [ ] Slides, code (.ipynb) and PDF ready for upload
